@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REDDY Anna – Private Channel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="bg-pattern"></div>
+
+  <div class="card">
+    <div class="top-badge">
+      <span class="dot"></span>
+      Private access • REDDY Anna
+    </div>
+
+    <div class="avatar-wrapper">
+      <div class="avatar-ring" aria-hidden="true"></div>
+      <img src="dp.jpg" alt="REDDY Anna" class="avatar" />
+    </div>
+
+    <h1 class="name">REDDY Anna</h1>
+    <p class="subtitle">
+      Elite <span>cricket calls & pre-match breakdowns</span> for players who think in odds, not emotions.
+    </p>
+
+    <div class="pill-row">
+      <div class="pill">Gold-standard Analysis</div>
+      <div class="pill">Discipline & Risk Control</div>
+      <div class="pill">Invite-Only Vibes</div>
+    </div>
+
+    <div class="timer-box">
+      <div id="timer">00:49</div>
+      <div class="timer-label">access window closing</div>
+    </div>
+
+    <a href="https://t.me/+g0ix7nHrygA0ODNl" class="cta-btn" id="cta">
+      Join REDDY Anna on Telegram
+    </a>
+
+    <p class="tagline">
+      Step into a room where <span>clarity, patience & numbers</span> speak louder than noise.
+    </p>
+
+    <div class="divider"></div>
+
+    <p class="sub-tagline">
+      Inside the channel, you’ll see calm breakdowns before big games, structured staking ideas and scoreboard-aware reads – not random late calls.
+    </p>
+
+    <div class="stats-row">
+      <div>Spots open: <span>Very limited</span></div>
+      <div>Mindset: <span>Professional & controlled</span></div>
+    </div>
+
+    <p class="disclaimer">
+      <strong>Note:</strong> Nothing here is a guarantee of profit. Decisions are yours – play only with money you can afford and keep your risk fixed.
+    </p>
+  </div>
+
+  <script>
+    function startTimer(duration, display) {
+      let timer = duration, minutes, seconds;
+      const interval = setInterval(function () {
+        minutes = parseInt(timer / 60, 10);
+        seconds = parseInt(timer % 60, 10);
+
+        minutes = minutes < 10 ? "0" + minutes : minutes;
+        seconds = seconds < 10 ? "0" + seconds : seconds;
+
+        display.textContent = minutes + ":" + seconds;
+
+        if (--timer < 0) {
+          timer = duration;
+        }
+      }, 1000);
+    }
+
+    window.onload = function () {
+      const countdownSeconds = 49;
+      const display = document.getElementById("timer");
+      startTimer(countdownSeconds, display);
+
+      document.getElementById("cta").addEventListener("click", function(e) {
+        e.preventDefault();
+        setTimeout(() => {
+          window.location.href = this.href;
+        }, 600);
+      });
+    };
+  </script>
+</body>
+</html>
